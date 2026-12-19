@@ -1,4 +1,4 @@
-### EX1 Creation of Employee, Weather dataset in WEKA Data Mining and Analysis Tool and perform Preprocessing
+### EX: 1 Creation of Employee, Weather dataset in WEKA Data Mining and Analysis Tool and perform Preprocessing
 
 ### Name: KAVI NILAVAN DK
 ### RegNo: 212223230103
